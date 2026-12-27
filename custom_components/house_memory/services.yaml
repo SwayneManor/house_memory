@@ -1,0 +1,71 @@
+reload:
+  name: Reload
+  description: Reload the house memory file and refresh the summary sensor.
+
+read:
+  name: Read
+  description: Return the current summarized house memory payload.
+
+initialize:
+  name: Initialize
+  description: Create or update the starter house memory profile with house, assistant, and people basics.
+  fields:
+    house_name:
+      required: false
+      selector:
+        text:
+      name: House name
+      description: Optional house name to store in the memory profile.
+    assistant_name:
+      required: false
+      selector:
+        text:
+      name: Assistant name
+      description: Optional assistant name to store in the memory profile.
+    people:
+      required: false
+      selector:
+        text:
+      name: People
+      description: Optional comma-separated person names to add, such as Sam, Alex.
+
+add_memory:
+  name: Add memory
+  description: Append a durable memory item to the house memory file. Exact duplicate text and subject pairs are ignored.
+  fields:
+    text:
+      required: true
+      selector:
+        text:
+          multiline: true
+      name: Text
+      description: The memory text to store.
+    category:
+      required: false
+      selector:
+        text:
+      name: Category
+      description: Optional category, such as preference, routine, project, or household.
+    subject:
+      required: false
+      selector:
+        text:
+      name: Subject
+      description: Optional person, room, project, or topic this memory is about.
+    source:
+      required: false
+      default: home_assistant
+      selector:
+        text:
+      name: Source
+      description: Where this memory came from.
+    confidence:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 1
+          step: 0.01
+          mode: slider
+      name: Confidence
+      description: Optional confidence score from 0 to 1.

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "house": {
+    "name": "Example House",
+    "assistant_name": "House Assistant",
+    "personality": [
+      "Warm, concise, and practical.",
+      "Speaks as the voice of the home when appropriate."
+    ],
+    "standing_rules": [
+      "Use household context when it is relevant.",
+      "Do not pretend memory is live Home Assistant state.",
+      "Acknowledge uncertainty when memory is incomplete."
+    ]
+  },
+  "people": {
+    "Alex": {
+      "display_name": "Alex",
+      "known_names": [
+        "Alex"
+      ],
+      "personal_profile": {
+        "general_description": [
+          "Alex enjoys practical smart home automation."
+        ],
+        "personality_notes": [],
+        "likes": [],
+        "dislikes": [],
+        "food_preferences": {
+          "likes": [],
+          "dislikes": [],
+          "favorite_meals": [],
+          "restaurants_or_cuisines": [],
+          "dietary_notes": []
+        },
+        "tv_and_movies": {
+          "likes": [],
+          "dislikes": [],
+          "favorite_shows": [],
+          "favorite_movies": [],
+          "genres": []
+        },
+        "music": {
+          "likes": [],
+          "dislikes": [],
+          "favorite_artists": [],
+          "favorite_genres": [],
+          "listening_contexts": []
+        },
+        "hobbies_and_interests": [],
+        "conversation_preferences": [
+          "Start with the practical answer first."
+        ]
+      },
+      "home_ai_context": {
+        "relationship_to_house_ai": [],
+        "current_projects": [],
+        "household_context": []
+      },
+      "assistant_should": [
+        "Use Alex's preferences only when they are relevant."
+      ],
+      "assistant_should_not": [
+        "Do not invent preferences that are not stored."
+      ],
+      "memory_policy": {
+        "profile_owner_approved": true,
+        "last_reviewed": "",
+        "allowed_memory_types": [
+          "communication preferences",
+          "likes and dislikes",
+          "food preferences",
+          "TV and movie preferences",
+          "music preferences",
+          "hobbies and interests",
+          "current projects",
+          "home routines",
+          "assistant behavior preferences",
+          "safe household context"
+        ],
+        "do_not_store": [
+          "medical details",
+          "financial details",
+          "legal details",
+          "private relationship details",
+          "secrets or credentials",
+          "passwords",
+          "PINs",
+          "API keys",
+          "precise addresses"
+        ]
+      }
+    }
+  },
+  "shared_preferences": {
+    "food": {
+      "both_like": [],
+      "shared_favorites": [],
+      "avoid_for_shared_meals": []
+    },
+    "tv_and_movies": {
+      "both_like": [],
+      "watch_together": [],
+      "avoid_for_shared_watching": []
+    },
+    "music": {
+      "both_like": [],
+      "house_background_music": [],
+      "avoid_for_shared_spaces": []
+    },
+    "activities": {
+      "both_enjoy": []
+    }
+  },
+  "home": {
+    "floors": {},
+    "areas": {},
+    "house_rules": {}
+  },
+  "memories": []
+}
